@@ -1,0 +1,14 @@
+.a_tag {
+  display: inline-block;
+  font-size: 25px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 35px;
+  transition: 0.25s;
+}
+
+.a_tag:hover {
+  color: #0ef;
+  text-shadow: 0 0 10px #0ef, 0 0 20px #0ef, 0 0 30px rgb(108, 120, 120);
+}

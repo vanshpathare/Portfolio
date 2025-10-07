@@ -1,0 +1,59 @@
+.skills{
+  display: grid;
+  padding: 70px 5% 0;
+  margin-top: 100px;
+  margin: 80px 4%;        
+  gap: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding-bottom: 100px;
+}
+
+
+.icon{
+  font-size: 2rem;        
+  color: #0ef;
+}
+
+.skillBox{
+   background-color: rgba(73, 73, 140, 0.69);
+   padding: 40px;
+   font-size: 13px;
+   font-weight: 700;
+   border-radius: 20px;
+   transition: background 0.5s, transform 0.5s;
+   box-shadow: 1px 1px 20px #012290f7;
+}
+
+.list{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(259px,1fr));
+  grid-gap: 40px;
+  margin-top: 50px;
+}
+
+.container{
+  padding: 30px;
+}
+
+.subtitle{
+   color: white;
+}
+
+.para{
+  color: white;
+}
+
+.learn{
+  display: inline-block;
+  padding: 12px 28px;
+  background: #0ef;
+  border-radius: 40px;
+  font-size: 16px;
+  color: #081b29;
+  letter-spacing: 1px;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 20px;
+  margin: 0px
+}

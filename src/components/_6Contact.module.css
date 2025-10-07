@@ -1,0 +1,134 @@
+ 
+.contactSection {
+  display: flex;
+  flex-wrap: wrap;  
+  gap: 40px;
+  padding: 80px 5%;
+  color: white;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding-bottom: 100px;
+  padding: 70px 5% 0;
+  margin-top: 100px;
+  margin: 80px 4%;
+}
+
+ 
+.contactLeft, .contactRight {
+  flex-basis: 45%;  
+  flex-grow: 1;
+}
+
+ 
+.title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.title span {
+  color: cyan;
+}
+
+.subTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.contactLeft p {
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+.contactList {
+  list-style: none;
+  padding: 0;
+}
+
+.contactList li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.contactList li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.contactList li a:hover {
+  color: cyan;
+}
+
+.icon {
+  color: cyan;
+  margin-right: 15px;
+  font-size: 1.5rem;
+}
+
+ 
+.contactRight form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contactRight form input, .contactRight form textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: #262626;
+  padding: 15px;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+}
+
+.submitBtn {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: cyan;
+  color: #111;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.submitBtn:hover {
+  box-shadow: 0 0 20px cyan;
+}
+
+ 
+@media (max-width: 768px) {
+  .contactLeft, .contactRight {
+    flex-basis: 100%;
+  }
+  .title {
+    font-size: 2.5rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .contactSection {
+    display: block;             
+    text-align: center; 
+    min-width: 100vw;   
+    padding: 80px 5%;
+  color: white;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding-bottom: 100px;
+  padding: 10px 5% 0;
+  margin-top: 100px;
+  margin: 20px 4%;     
+  }
+}

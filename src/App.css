@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+  font-family: 'poppins', sans-serif;
+}
+
+.header{
+  position: fixed;
+  top:0;
+  left: 0;
+  width: 100%;
+  padding: 10px 10%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+   
+}
+
+/* .about_me{
+  display: flex;
+  align-items: center;
+  padding: 70px 10% 0;
+  margin-top: 20px;
+} */

@@ -1,0 +1,172 @@
+.text {
+  color: aliceblue;
+  padding: 70px 10% 0;
+  padding-left: 30px;
+  padding-top: 10px;
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeUp 1.2s ease-out forwards;
+}
+
+@media screen and (max-width: 768px) {
+  .text {
+    display: block;              
+    text-align: center;          
+  }
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.text h1{
+  margin-top: 0px;
+  padding-top:-30px;
+   font-family: 'Montserrat', sans-serif;
+  font-weight: 800;  
+  font-size: 2.3rem;
+    
+
+}
+
+.text h3{
+  margin-bottom: 0px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;  
+  font-size: 2.3rem;
+
+}
+
+.symbols {
+  display: flex;
+  gap: 20px;  
+  margin-top: 20px;  
+}
+
+.symbols a {
+  font-size: 2rem;        
+  color: #fff;            
+  transition: 0.3s ease;
+  border-radius: 50%;            
+  padding: 12px;                 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid transparent;  
+}
+
+.symbols a:hover {
+  color: #0ef;            
+  border: 2px solid #0ef;        
+  box-shadow: 
+    0 0 10px #0ef,
+    0 0 20px #0ef,
+    0 0 30px #0ef,
+    0 0 40px #0ef;
+  text-shadow: 
+    0 0 5px #0ef,
+    0 0 10px #0ef,
+    0 0 20px #0ef;
+  transform: scale(1.15);       /* zoom-in effect ke liye*/
+}
+
+.image{
+  background-image: url('/Profile_Image.png');
+  height: 500px;
+  width: 500px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+  padding: 5px;
+  background-clip: content-box;    
+  box-shadow: 0 0 10px #0ef, 0 0 20px #f0f, 0 0 30px #0ef, 0 0 40px #f0f;
+}
+
+
+
+
+.about_me{
+  display: flex;
+  align-items: center;
+  padding: 70px 5% 0;
+  margin-top: 100px;
+  margin: 80px 4%;        
+  gap: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding-bottom: 100px;
+  
+}
+
+@media screen and (max-width: 768px) {
+  .about_me {
+    display: block;             
+    text-align: center;
+    justify-content: center;   
+    align-items: center;      
+  }
+}
+
+ 
+.about_me .text {
+  flex: 0 0 65%; 
+}
+
+.about_me .image {
+  flex: 0 0 35%;
+}
+
+.role {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 1.8rem;
+  color: #0ef;
+  margin-top: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #0ef;   
+  width: 0;
+  animation: typing 3s steps(22) forwards, blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 18ch;  
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+.more_button{
+  display: inline-block;
+  padding: 12px 28px;
+  background: #0ef;
+  border-radius: 40px;
+  font-size: 16px;
+  color: #081b29;
+  letter-spacing: 1px;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 20px
+}
+
+.more_button :hover{
+  box-shadow: 0 0 5px cyan,
+  0 0 25px cyan,
+  0 0 50px cyan,
+  0 0 100px cyan,
+}

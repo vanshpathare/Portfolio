@@ -1,0 +1,15 @@
+.projects{
+  padding: 70px 5% 0;
+  margin-top: 100px;
+  margin: 80px 4%;        
+  gap: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding-bottom: 100px;
+}
+
+.carousel_item img {
+  height: 500px;         /* Adjust as needed */
+  object-fit: cover;     /* Keeps image aspect ratio */
+  width: 100%;
+}
